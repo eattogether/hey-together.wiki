@@ -10,3 +10,4 @@
 
 ## 컨벤션
 - [데일리 컨벤션](https://github.com/eattogether/hey-together/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [깃 컨벤션] (https://github.com/eattogether/hey-together/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
