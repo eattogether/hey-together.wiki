@@ -8,6 +8,7 @@
 - [2019-11-26 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2019-11-27 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-27-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 - [2019-11-29 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-29-%ED%9A%8C%EC%9D%98%EB%A1%9D)
+- [2019-12-02 회의록](https://github.com/eattogether/hey-together/wiki/2019-12-02-%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 ## 컨벤션
 - [팀 규칙](https://github.com/eattogether/hey-together/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
