@@ -1,6 +1,6 @@
 ## 기능
 - [기능 목록](https://github.com/eattogether/hey-together/wiki/%EA%B8%B0%EB%8A%A5-%EB%AA%A9%EB%A1%9D)
-- [시나리오]()
+- [시나리오](https://github.com/eattogether/hey-together/wiki/%5B%EB%A7%88!-%EA%B0%99%EC%9D%B4%EB%AC%B5%EC%9E%90%5D-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4)
 
 ## 데일리
 - [2019-11-27 데일리](https://github.com/eattogether/hey-together/wiki/2019-11-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
