@@ -20,6 +20,7 @@
 - [데일리 문서 템플릿](https://github.com/eattogether/hey-together/wiki/%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EB%AC%B8%EC%84%9C-%ED%85%9C%ED%94%8C%EB%A6%BF)
 - [팀 규칙](https://github.com/eattogether/hey-together/wiki/%ED%8C%80-%EA%B7%9C%EC%B9%99)
 - [깃 컨벤션](https://github.com/eattogether/hey-together/wiki/%EA%B9%83-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [세부 개발 컨벤션](https://github.com/eattogether/hey-together/wiki/%EC%84%B8%EB%B6%80-%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 기술문서
 - [Spring Rest Docs로 API 문서화하기](https://github.com/eattogether/hey-together/wiki/Spring-Rest-Docs%EB%A1%9C-API-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0)
