@@ -38,6 +38,7 @@
 
 ![Spring%20Rest%20Docs%20API/Untitled%205.png](https://i.imgur.com/ItF68HR.png)
 
+```
     @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
     @ExtendWith({RestDocumentationExtension.class, SpringExtension.class})
     @AutoConfigureRestDocs(uriScheme = "https", uriHost = "docs.api.com")
@@ -63,7 +64,9 @@
                                     fieldWithPath("contents").description("this is contents."))));
         }
     }
+```
 
+```
     @RestController
     public class ArticleController {
         @GetMapping("/")
@@ -72,7 +75,9 @@
             return articleDto;
         }
     }
+```
 
+```
     public class ArticleDto {
         private String title;
         private String contents;
@@ -87,6 +92,7 @@
     
         // 생략
     }
+```
 
 - `src/docs/asciidoc/api-docs.adoc` 위치로 문서 작성
 
