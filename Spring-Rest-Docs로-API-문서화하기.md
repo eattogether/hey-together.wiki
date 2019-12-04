@@ -1,5 +1,3 @@
-# Spring Rest Docs로 API 문서화하기
-
 ### 참고자료
 
 - [https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/) **★**
