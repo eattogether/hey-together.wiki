@@ -38,60 +38,60 @@
 
 ![Spring%20Rest%20Docs%20API/Untitled%205.png](https://i.imgur.com/ItF68HR.png)
 
-```
-    @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
-    @ExtendWith({RestDocumentationExtension.class, SpringExtension.class})
-    @AutoConfigureRestDocs(uriScheme = "https", uriHost = "docs.api.com")
-    public class ArticleControllerTest {
-    
-        private WebTestClient webTestClient;
-    
-        @BeforeEach
-        public void setUp(ApplicationContext applicationContext, RestDocumentationContextProvider restDocumentation) {
-            this.webTestClient = WebTestClient.bindToApplicationContext(applicationContext)
-                    .configureClient()
-                    .filter(documentationConfiguration(restDocumentation))
-                    .build();
-        }
-    
-        @Test
-        void example() {
-            this.webTestClient.get().uri("/").accept(MediaType.APPLICATION_JSON)
-                    .exchange().expectStatus().isOk().expectBody()
-                    .consumeWith(document("index",
-                            responseFields(
-                                    fieldWithPath("title").description("this is title."),
-                                    fieldWithPath("contents").description("this is contents."))));
-        }
+```java
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
+@ExtendWith({RestDocumentationExtension.class, SpringExtension.class})
+@AutoConfigureRestDocs(uriScheme = "https", uriHost = "docs.api.com")
+public class ArticleControllerTest {
+
+    private WebTestClient webTestClient;
+
+    @BeforeEach
+    public void setUp(ApplicationContext applicationContext, RestDocumentationContextProvider restDocumentation) {
+        this.webTestClient = WebTestClient.bindToApplicationContext(applicationContext)
+                .configureClient()
+                .filter(documentationConfiguration(restDocumentation))
+                .build();
     }
+
+    @Test
+    void example() {
+        this.webTestClient.get().uri("/").accept(MediaType.APPLICATION_JSON)
+                .exchange().expectStatus().isOk().expectBody()
+                .consumeWith(document("index",
+                        responseFields(
+                                fieldWithPath("title").description("this is title."),
+                                fieldWithPath("contents").description("this is contents."))));
+    }
+}
 ```
 
-```
-    @RestController
-    public class ArticleController {
-        @GetMapping("/")
-        public ArticleDto test() {
-            ArticleDto articleDto = new ArticleDto("ex-title", "ex-contents");
-            return articleDto;
-        }
+```java
+@RestController
+public class ArticleController {
+    @GetMapping("/")
+    public ArticleDto test() {
+        ArticleDto articleDto = new ArticleDto("ex-title", "ex-contents");
+        return articleDto;
     }
+}
 ```
 
-```
-    public class ArticleDto {
-        private String title;
-        private String contents;
-    
-        public ArticleDto() {
-        }
-    
-        public ArticleDto(String title, String contents) {
-            this.title = title;
-            this.contents = contents;
-        }
-    
-        // 생략
+```java
+public class ArticleDto {
+    private String title;
+    private String contents;
+
+    public ArticleDto() {
     }
+
+    public ArticleDto(String title, String contents) {
+        this.title = title;
+        this.contents = contents;
+    }
+
+    // 생략
+}
 ```
 
 - `src/docs/asciidoc/api-docs.adoc` 위치로 문서 작성
