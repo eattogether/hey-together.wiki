@@ -20,23 +20,23 @@
     - `testCompile 'org.springframework.restdocs:spring-restdocs-mockmvc:{project-version}'` 부분 사용하는 테스트 객체에 맞게 변경 (MockMvc, WebTestClient, REST Assured)
     - 아래는 필요한 의존성. (test 디렉토리가 아닌, 별도로 생성한 acceptanceTest라는 디렉토리에서 구현중이라서 acceptanceTestImplementation으로 되어있음)
 
-![Spring%20Rest%20Docs%20API/Untitled.png](Spring%20Rest%20Docs%20API/Untitled.png)
+![Spring%20Rest%20Docs%20API/Untitled.png](https://i.imgur.com/Bo7wBnS.png)
 
-![Spring%20Rest%20Docs%20API/Untitled%201.png](Spring%20Rest%20Docs%20API/Untitled%201.png)
+![Spring%20Rest%20Docs%20API/Untitled%201.png](https://i.imgur.com/CQPUwiJ.png)
 
 - `build.gradle`에 bootJar 추가
 
-![Spring%20Rest%20Docs%20API/Untitled%202.png](Spring%20Rest%20Docs%20API/Untitled%202.png)
+![Spring%20Rest%20Docs%20API/Untitled%202.png](https://i.imgur.com/KHJdER7.png)
 
 - JUnit 5 기준
 
-![Spring%20Rest%20Docs%20API/Untitled%203.png](Spring%20Rest%20Docs%20API/Untitled%203.png)
+![Spring%20Rest%20Docs%20API/Untitled%203.png](https://i.imgur.com/GmlWfTA.png)
 
-![Spring%20Rest%20Docs%20API/Untitled%204.png](Spring%20Rest%20Docs%20API/Untitled%204.png)
+![Spring%20Rest%20Docs%20API/Untitled%204.png](https://i.imgur.com/NnHbHIQ.png)
 
 - API에 맞게 테스트 작성 (ArticeController 예제)
 
-![Spring%20Rest%20Docs%20API/Untitled%205.png](Spring%20Rest%20Docs%20API/Untitled%205.png)
+![Spring%20Rest%20Docs%20API/Untitled%205.png](https://i.imgur.com/ItF68HR.png)
 
     @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT)
     @ExtendWith({RestDocumentationExtension.class, SpringExtension.class})
@@ -90,14 +90,14 @@
 
 - `src/docs/asciidoc/api-docs.adoc` 위치로 문서 작성
 
-![Spring%20Rest%20Docs%20API/Untitled%206.png](Spring%20Rest%20Docs%20API/Untitled%206.png)
+![Spring%20Rest%20Docs%20API/Untitled%206.png](https://i.imgur.com/lBYFQpN.png)
 
 - 테스트를 돌리면 `build/generated-snippets`에서 생성된 스니펫 확인 가능
 
-![Spring%20Rest%20Docs%20API/Untitled%207.png](Spring%20Rest%20Docs%20API/Untitled%207.png)
+![Spring%20Rest%20Docs%20API/Untitled%207.png](https://i.imgur.com/C8aBBNG.png)
 
 - `build.gradle`의 bootJar을 실행시키면 `build/asciidoc/html5` (build.gradle에서 우리가 설정한 경로) 에서 생성된 HTML파일 확인가능
 
-![Spring%20Rest%20Docs%20API/Untitled%208.png](Spring%20Rest%20Docs%20API/Untitled%208.png)
+![Spring%20Rest%20Docs%20API/Untitled%208.png](https://i.imgur.com/NsqNn9N.png)
 
-![Spring%20Rest%20Docs%20API/Untitled%209.png](Spring%20Rest%20Docs%20API/Untitled%209.png)
+![Spring%20Rest%20Docs%20API/Untitled%209.png](https://i.imgur.com/W7t39H8.png)
