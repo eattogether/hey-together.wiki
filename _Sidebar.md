@@ -24,5 +24,5 @@
 - [세부 개발 컨벤션](https://github.com/eattogether/hey-together/wiki/%EC%84%B8%EB%B6%80-%EA%B0%9C%EB%B0%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ## 기술문서
-- [Spring Rest Docs로 API 문서화하기](https://github.com/eattogether/hey-together/wiki/Spring-Rest-Docs%EB%A1%9C-API-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0)
 - [인수테스트 디렉토리 분리](https://github.com/eattogether/hey-together/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%B6%84%EB%A6%AC)
+- [Spring Rest Docs로 API 문서화하기](https://github.com/eattogether/hey-together/wiki/Spring-Rest-Docs%EB%A1%9C-API-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0)
