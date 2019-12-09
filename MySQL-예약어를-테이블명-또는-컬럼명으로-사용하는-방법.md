@@ -18,12 +18,12 @@
 
         <a href='https://ifh.cc/v-zmBrJ' target='_blank'><img src='https://ifh.cc/g/zmBrJ.jpg' border='0'>
  
-* 테이블명 또는 컬럼명을 변경하면 해결할 수 있지만, 아예 사용할 수 없도록 막아놓았는지 궁금했음..
+* 테이블명 또는 컬럼명을 변경할 수도 있지만, 예약어를 아예 사용할 수 없도록 막아놓았는지 궁금했음..
 <br/> <br/> <br/>
 
-## 테이블명 또는 컬럼명에 MySQL 예약어 사용하기
+## MySQL 예약어를 테이블명 또는 컬럼명으로 사용하는 방법
 
-### 1. @Table 어노테이션의 name 속성 사용하기
+### 1. @Table 어노테이션의 name 속성 설정하기
 * ```@Table(name = "`order`")``` 
 
     <a href='https://ifh.cc/v-EZd6P' target='_blank'><img src='https://ifh.cc/g/EZd6P.jpg' border='0'>
