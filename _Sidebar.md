@@ -16,6 +16,8 @@
 - [2019-12-05 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-06 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-06-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
+### 3주차
+- [2019-12-09 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
 ## 회의록
 - [2019-11-26 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
