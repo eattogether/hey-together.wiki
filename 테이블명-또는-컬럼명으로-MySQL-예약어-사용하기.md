@@ -18,7 +18,7 @@
 
         <a href='https://ifh.cc/v-zmBrJ' target='_blank'><img src='https://ifh.cc/g/zmBrJ.jpg' border='0'>
  
-* ~~테이블명 또는 컬럼명을 변경하면 해결될 문제이지만, 아예 사용할 수 없도록 막아놓았는지 궁금했음..~~
+* 테이블명 또는 컬럼명을 변경하면 해결할 수 있지만, 아예 사용할 수 없도록 막아놓았는지 궁금했음..
 <br/> <br/> <br/>
 
 ## 테이블명 또는 컬럼명에 MySQL 예약어 사용하기
