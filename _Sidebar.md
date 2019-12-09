@@ -36,3 +36,4 @@
 ## 기술문서
 - [인수테스트 디렉토리 분리](https://github.com/eattogether/hey-together/wiki/%EC%9D%B8%EC%88%98%ED%85%8C%EC%8A%A4%ED%8A%B8-%EB%94%94%EB%A0%89%ED%86%A0%EB%A6%AC-%EB%B6%84%EB%A6%AC)
 - [Spring Rest Docs로 API 문서화하기](https://github.com/eattogether/hey-together/wiki/Spring-Rest-Docs%EB%A1%9C-API-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0)
+- [테이블명으로 MySQL 예약어 사용하기](https://github.com/eattogether/hey-together/wiki/%ED%85%8C%EC%9D%B4%EB%B8%94%EB%AA%85-%EB%98%90%EB%8A%94-%EC%BB%AC%EB%9F%BC%EB%AA%85%EC%97%90-MySQL-%EC%98%88%EC%95%BD%EC%96%B4-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0)
