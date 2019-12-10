@@ -19,6 +19,7 @@
 #### 3주차
 - [2019-12-09 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-10 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+- [2019-12-10 삽질 + B코치 피드백](https://github.com/eattogether/hey-together/wiki/12.10%EC%9D%BC%EC%9E%90-%EA%B3%A0%EB%AF%BC%EA%B3%BC-Brown%EC%BD%94%EC%B9%98-%EC%A1%B0%EC%96%B8)
 
 ## 회의록
 - [2019-11-26 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
