@@ -4,19 +4,19 @@
 
 
 ## 데일리
-### 1주차
+#### 1주차
 - [2019-11-27 데일리](https://github.com/eattogether/hey-together/wiki/2019-11-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-11-28 데일리](https://github.com/eattogether/hey-together/wiki/2019-11-28-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-11-29 데일리](https://github.com/eattogether/hey-together/wiki/2019-11-29-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
-### 2주차
+#### 2주차
 - [2019-12-02 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-02-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-03 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-03-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-04 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-04-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-05 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-05-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-06 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-06-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
-### 3주차
+#### 3주차
 - [2019-12-09 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-10 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
