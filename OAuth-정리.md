@@ -126,7 +126,7 @@
 # 정리
 
 - OAuth를 사용자 인증을 위한 방법으로 쓸 수 있지만,
-- OAuth의 주요 목적은 **허가(Authorization)**이다.
+- OAuth의 주요 목적은 **허가(Authorization)** 이다.
 - OAuth2.0은 웹 애플리케이션이 아닌 애플리케이션 지원 강화
 - OAuth2.0은 암호화가 필요 없음 HTTPS를 사용하고 HMAC을 사용하지 않는다.
 - Access Token 갱신 OAuth 1.0에서 Access Token을 받으면 Access Token을 계속 사용할 수 있었다. 트위터의 경우에는 Access Token을 만료시키지 않는다.
