@@ -1,1 +1,1 @@
-### 올 이예지~~~
+copyright@eat-together
