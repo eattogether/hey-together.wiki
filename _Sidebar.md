@@ -19,8 +19,8 @@
 #### 3주차
 - [2019-12-09 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-09-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-10 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
-- [2019-12-10 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
-- [2019-12-10 삽질 + B코치 피드백](https://github.com/eattogether/hey-together/wiki/12.10%EC%9D%BC%EC%9E%90-%EA%B3%A0%EB%AF%BC%EA%B3%BC-Brown%EC%BD%94%EC%B9%98-%EC%A1%B0%EC%96%B8)
+- [2019-12-11 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+
 
 ## 회의록
 - [2019-11-26 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
@@ -41,3 +41,5 @@
 - [Spring Rest Docs로 API 문서화하기](https://github.com/eattogether/hey-together/wiki/Spring-Rest-Docs%EB%A1%9C-API-%EB%AC%B8%EC%84%9C%ED%99%94%ED%95%98%EA%B8%B0)
 - [MySQL 예약어를 테이블명으로 사용하는 방법](https://github.com/eattogether/hey-together/wiki/MySQL-%EC%98%88%EC%95%BD%EC%96%B4%EB%A5%BC-%ED%85%8C%EC%9D%B4%EB%B8%94%EB%AA%85-%EB%98%90%EB%8A%94-%EC%BB%AC%EB%9F%BC%EB%AA%85%EC%9C%BC%EB%A1%9C-%EC%82%AC%EC%9A%A9%ED%95%98%EB%8A%94-%EB%B0%A9%EB%B2%95)
 - [OAuth](https://github.com/eattogether/hey-together/wiki/OAuth-%EC%A0%95%EB%A6%AC)
+- [[2019-12-10] 삽질 + B코치 피드백](https://github.com/eattogether/hey-together/wiki/12.10%EC%9D%BC%EC%9E%90-%EA%B3%A0%EB%AF%BC%EA%B3%BC-Brown%EC%BD%94%EC%B9%98-%EC%A1%B0%EC%96%B8)
+
