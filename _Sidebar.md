@@ -21,6 +21,7 @@
 - [2019-12-10 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-10-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-11 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-11-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-12 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-12-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+- [2019-12-13 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-13-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 
 
 ## 회의록
