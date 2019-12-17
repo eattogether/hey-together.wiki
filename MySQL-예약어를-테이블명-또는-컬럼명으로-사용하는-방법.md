@@ -29,7 +29,7 @@
 
     <a href='https://ifh.cc/v-EZd6P' target='_blank'><img src='https://ifh.cc/g/EZd6P.jpg' border='0'>
 
-* ```@Table(name = "\\"order\\"")```
+* ```@Table(name = "\"order\"")```
 
     <a href='https://ifh.cc/v-71rOr' target='_blank'><img src='https://ifh.cc/g/71rOr.jpg' border='0'>
 
