@@ -15,9 +15,9 @@
 # 과정
 
 ### `build.gradle`에 Configuration 추가
-    - Spring Boot라면 버전 생략 가능
-    - `testCompile 'org.springframework.restdocs:spring-restdocs-mockmvc:{project-version}'` 부분 사용하는 테스트 객체에 맞게 변경 (MockMvc, WebTestClient, REST Assured)
-    - 아래는 필요한 의존성. (test 디렉토리가 아닌, 별도로 생성한 acceptanceTest라는 디렉토리에서 구현중이라서 acceptanceTestImplementation으로 되어있음)
+- Spring Boot라면 버전 생략 가능
+- `testCompile 'org.springframework.restdocs:spring-restdocs-mockmvc:{project-version}'` 부분 사용하는 테스트 객체에 맞게 변경 (MockMvc, WebTestClient, REST Assured)
+- 아래는 필요한 의존성. (test 디렉토리가 아닌, 별도로 생성한 acceptanceTest라는 디렉토리에서 구현중이라서 acceptanceTestImplementation으로 되어있음)
 
 ![Spring%20Rest%20Docs%20API/Untitled.png](https://i.imgur.com/Bo7wBnS.png)
 
@@ -34,11 +34,12 @@
 ![Spring%20Rest%20Docs%20API/Untitled%204.png](https://i.imgur.com/NnHbHIQ.png)
 
 ### API에 맞게 테스트 작성 (ArticeController 예제)
-  - docs처럼 `bindToApplicationContext()`가 아닌 `bindToServer()`를 이용해 webtestclient를 초기화해야 spring mvc의 bean 인식 가능
-  - `responseFields`안에 필드 명시하는 방법들
-    - `fieldWithPath` : 기본적으로 필드 명시
-    - `subsectionWithPath` : 깊이 들어가지않고 high-level로 표현가능. 보통 dto같은 직접만든 객체 표현할때 유용
-    - 다양한 방법이 있다. [docs 해당 부분](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#documenting-your-api-request-response-payloads-subsections) 참고
+- docs처럼 `bindToApplicationContext()`가 아닌 `bindToServer()`를 이용해 webtestclient를 초기화해야 spring mvc의 bean 인식 가능
+- `responseFields`안에 필드 명시하는 방법들
+  - `fieldWithPath` : 기본적으로 필드 명시
+  - `subsectionWithPath` : 깊이 들어가지않고 high-level로 표현가능. 보통 dto같은 직접만든 객체 표현할때 유용
+  - `fieldWithPath("exampleField").description("Text").optional()` : 값이 null이거나 없을수도있으면 optional() 등..
+  - 다양한 방법이 있다. [docs 해당 부분](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/#documenting-your-api-request-response-payloads-subsections) 참고
 
 ![Spring%20Rest%20Docs%20API/Untitled%205.png](https://i.imgur.com/ItF68HR.png)
 
