@@ -1,3 +1,5 @@
+> 본 문서는 Spring Rest Docs + @SpringBootTest + WebTestClient 버전의 예제로 설명
+
 ### 참고자료
 
 - [https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/](https://docs.spring.io/spring-restdocs/docs/2.0.4.RELEASE/reference/html5/) **★**
