@@ -18,7 +18,7 @@
 - [JWT] (https://github.com/eattogether/hey-together/wiki/JWT%EB%9E%80%3F!)
 
 ## 🔥 이슈
-- [각자 추가하셈]()
+- [우리는 왜 실패했는가](https://github.com/eattogether/hey-together/wiki/%EC%9A%B0%EB%A6%AC%EB%8A%94-%EC%99%9C-%EC%8B%A4%ED%8C%A8%ED%96%88%EB%8A%94%EA%B0%80)
 
 ## 👨‍💻 회의록
 - [2019-11-26 회의록](https://github.com/eattogether/hey-together/wiki/2019-11-26-%ED%9A%8C%EC%9D%98%EB%A1%9D)
