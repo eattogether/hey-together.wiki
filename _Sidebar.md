@@ -57,3 +57,4 @@
 - [2019-12-23 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-23-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-24 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-24-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
 - [2019-12-26 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-26-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
+- [2019-12-27 데일리](https://github.com/eattogether/hey-together/wiki/2019-12-27-%EB%8D%B0%EC%9D%BC%EB%A6%AC)
